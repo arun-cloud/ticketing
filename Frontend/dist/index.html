@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/dist/logo.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ibn Sina College — Admin Panel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <!-- Boot splash: inlined so it paints before the JS/CSS bundle loads (also reused by <AppSplash />). -->
+    <style>
+      .app-splash {
+        position: fixed; inset: 0; z-index: 9998;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
+        background: oklch(98.5% 0.006 262);
+        animation: app-splash-in 240ms ease both;
+      }
+      .app-splash-logo {
+        width: 76px; height: 76px; padding: 8px; object-fit: contain;
+        border-radius: 20px; background: #fff;
+        box-shadow: 0 10px 34px oklch(20% 0.08 262 / 0.14), 0 0 0 1px oklch(20% 0.08 262 / 0.06);
+        animation: app-splash-pulse 1.8s ease-in-out infinite;
+      }
+      .app-splash-bar {
+        position: relative; overflow: hidden;
+        width: 128px; height: 3px; border-radius: 99px;
+        background: oklch(20% 0.08 262 / 0.08);
+      }
+      .app-splash-bar::after {
+        content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 40%;
+        border-radius: inherit;
+        background: linear-gradient(90deg, oklch(78% 0.164 74), oklch(62.5% 0.194 70));
+        animation: app-splash-slide 1.15s ease-in-out infinite;
+      }
+      @keyframes app-splash-in    { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes app-splash-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+      @keyframes app-splash-slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+      @media (prefers-reduced-motion: reduce) {
+        .app-splash, .app-splash-logo, .app-splash-bar::after { animation: none; }
+      }
+    </style>
+    <script type="module" crossorigin src="/dist/assets/index-hrOyUTlm.js"></script>
+    <link rel="stylesheet" crossorigin href="/dist/assets/index-ClH_EVz8.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="app-splash" role="status" aria-busy="true">
+        <img class="app-splash-logo" src="/dist/logo.jpg" alt="" />
+        <div class="app-splash-bar"></div>
+      </div>
+    </div>
+
+  </body>
+</html>

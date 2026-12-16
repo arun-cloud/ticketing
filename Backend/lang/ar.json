@@ -1,0 +1,8 @@
+{
+    "(and :count more error)": "(وخطأ واحد آخر)",
+    "(and :count more errors)": "(و:count أخطاء أخرى)",
+    "Too Many Attempts.": "محاولات كثيرة جدًا.",
+    "Unauthenticated.": "غير مصرح. يرجى تسجيل الدخول.",
+    "This action is unauthorized.": "ليست لديك صلاحية للقيام بهذا الإجراء.",
+    "This system is currently unavailable. Please contact the system administrator.": "النظام غير متاح حاليًا. يرجى التواصل مع مسؤول النظام."
+}
