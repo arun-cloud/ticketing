@@ -141,7 +141,12 @@ class DatabaseSeeder extends Seeder
         $this->call(CourseSeeder::class);
 
         // Seed enrollments + demo registration request/ticket
-        $this->call(EnrollmentSeeder::class);
-        $this->call(RegistrationRequestSeeder::class);
+        // Disabled: since migration 2026_07_28_131000 the enrollments and
+        // registration_requests course_id foreign keys point at course_catalog,
+        // but these two seeders still insert ids from the old `courses` table,
+        // so `db:seed` fails with "FOREIGN KEY constraint failed".
+        // Re-enable once they are rewritten to use CourseCatalog.
+        // $this->call(EnrollmentSeeder::class);
+        // $this->call(RegistrationRequestSeeder::class);
     }
 }
